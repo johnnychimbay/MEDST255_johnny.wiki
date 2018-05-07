@@ -1,0 +1,17 @@
+Johnny Chimbay
+Prof. DeFelice                                         
+Mdst255
+5/8/18
+                “Poor Images” and Quality of Message
+      I believe that ‘poor images’ can take away from the message that is trying to be delivered in the sense that they define the potency(effectiveness) of the delivery. The aspect of the importance of the message in the quality and categorization of the pictures especially when compared to the aspect of visualization gives comparative association in terms of experience. In addition, it gives the view of materialization of that experience shown in the picture or the picture is trying to deliver. The effects can be seen in different aspects. 
+Capitalism
+Capitalism in a picture is given by the determination of its quality through the delivery of the integral perception to draw attention. In this sense, a picture’s intensity causes the immersion of an individual and thus delivery of the intensity in terms of focus. The poor image, in this case, will drive away the focus of the individual as it takes away their immersion into the visual representation. In this way, the message that is being relayed is often dismissed as unworthy and cheap (p. 7).
+Aesthetics
+Appeal and attraction go hand in hand and this applies heavily to imagery. Categorization of this appeal is however dependent on the representation of the resolution which gives a picture of the authenticity of belonging with a certain period and time and thus widely accepted or denied (p. 3). In view of this, poor images shift the focus from the present towards outlook of the past which in its sense tends to take away the focus of the message and thus delivery as if it is a past tense thus no relation to the present. In its delivery, it forces the aspect of age acceptability limit for an audience.
+Impression
+The allusion to the development and economic stability is defined by the quality of life within a certain social class. Definitive delivery of this can be given with the affordability and acceptability of the quality of pictures. Relatively in the determination of the audience that is going to view the pictures, the view is considered similar (p. 6). In this area, ‘life imitates art’ is in the actualization of the fact that the rich would be able to afford quality pictures as compared to the poor. In realization of this, the impression of the quality of picture states how an audience is viewed. The “silent” message that is delivered with poor images is that they are undervalued in terms of the economic capability and thus their importance. It, therefore, impinges that the message delivered within an image can be ignored by the audience in the same way their worth was ignored as part of transference of emotions.
+Value
+However, the opposing fact can be said to be true as well. In as much as it takes away the value of the message, it also sends the quality of a product especially when it is done in secret. The fact that smuggled pictures and video are indicative of their wealth of information and the demand that they possess. In this delivery in social aspect such as YouTube in poor quality with reference to their origin just shows how much value the original images are. In this way, the “poor images” just emphasize the quality of the message (p. 4).
+
+References
+Steyrel, Hito. In defense of the poor images. 2009, 10: 1-9. http://www.e-flux.com/journal/10/61362/in-defense-of-the-poor-image/. Accesses 7 May 2007
